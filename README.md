@@ -2,13 +2,15 @@
 ### 🔭 I build things with JavaScript, React, and Typescript
 
 ---
+## 👨‍💻 About Me
 
-## 👨💻 About Me  
-I'm a passionate frontend developer who enjoys building modern, high-performance web applications. I love working with **HTML, CSS, JavaScript, TypeScript, and Tailwind CSS**, and I'm currently expanding my skills in **React**. I'm always exploring new tools and technologies to improve my workflow.
+I'm a **Full Stack Web Developer** passionate about building modern, responsive, and user-friendly web applications.
 
-Currently, I'm focused on strengthening my **React skills** while working on exciting real-world projects. Feel free to reach out if you want to talk about **web development**, open-source, or cool tech ideas!
+I work with **JavaScript, React, Next.js, Node.js, Express.js, and MongoDB**, focusing on developing complete web solutions with seamless frontend and backend integration.
 
----
+Currently, I'm focused on improving my problem-solving skills, exploring modern technologies, and building practical web applications.
+
+Feel free to connect with me about **Web Development and Software Engineering!**
 
 ## 🛠️ Tech Stack  
 
